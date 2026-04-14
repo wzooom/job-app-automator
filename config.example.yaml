@@ -1,0 +1,48 @@
+user_profile:
+  name: "Your Name"
+  target_roles:
+    - "Software Engineer"
+    - "Backend Engineer"
+    - "Frontend Engineer"
+    - "Full Stack Engineer"
+    - "ML Engineer"
+    - "Data Scientist"
+    - "Data Engineer"
+    - "AI Engineer"
+  target_keywords:
+    - "new grad"
+    - "entry level"
+    - "junior"
+    - "associate"
+    - "early career"
+  location: "SF Bay Area"
+  remote_ok: true
+  min_company_size: 50
+  experience_levels:
+    - "new grad"
+    - "entry level"
+    - "junior"
+  match_threshold: 0.50
+  daily_application_target: 8
+  schedule_days: 14
+
+scraper:
+  github_repos:
+    - "SimplifyJobs/New-Grad-Positions"
+  request_delay_min: 2.0
+  request_delay_max: 5.0
+  # Optional: GitHub Personal Access Token for higher rate limits (5000 req/hr vs 60 req/hr)
+  # github_pat: "ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+claude:
+  model: "sonnet"
+  timeout_seconds: 120
+  min_delay_between_calls: 2.0
+
+discovery:
+  target_qualified_jobs: 100
+  max_discovery_rounds: 15
+  companies_per_claude_call: 30
+  ats_probe_batch_size: 50
+  enrich_batch_size: 50
+  max_claude_enrichment_calls: 30

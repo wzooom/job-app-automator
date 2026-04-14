@@ -1,0 +1,11 @@
+data/
+*.db
+.browser_state/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+config.yaml
+.env
